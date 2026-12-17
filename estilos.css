@@ -24,13 +24,32 @@ body {
 }
 
 h1 {
-    margin-bottom: 30px;
+    margin-bottom: 25px;
+}
+
+.configuracion {
+    margin-bottom: 25px;
+}
+
+.configuracion label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid black;
+    border-radius: 5px;
+    font-size: 16px;
 }
 
 .contadores {
     display: flex;
     justify-content: space-around;
     margin-bottom: 25px;
+    gap: 10px;
 }
 
 .caja {
@@ -66,4 +85,9 @@ button:hover {
 
 .reiniciar {
     background-color: #777777;
+}
+
+#mensaje {
+    margin-top: 15px;
+    font-weight: bold;
 }
